@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Alice",
+        "friend": "Bob",
+        "workshops": [
+            {
+                "name": "Malen",
+                "priority": 3
+            },
+            {
+                "name": "Freibad",
+                "priority": 2
+            }
+        ]
+    },
+    {
+        "name": "Bob",
+        "friend": "Alice",
+        "workshops": [
+            {
+                "name": "Boxen",
+                "priority": 3
+            },
+            {
+                "name": "Freibad",
+                "priority": 2
+            }
+        ]
+    }
+]

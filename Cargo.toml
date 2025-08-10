@@ -1,0 +1,8 @@
+[package]
+name = "workshop-matching"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+logicng = {version = "0.1.0-alpha.3", features = ["open_wbo"] }
+json = "0.12.4"

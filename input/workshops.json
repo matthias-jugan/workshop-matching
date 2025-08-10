@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Malen",
+        "slot": "V",
+        "limit": 5
+    },
+    {
+        "name": "Boxen",
+        "slot": "N",
+        "limit": 5
+    },
+    {
+        "name": "Freibad",
+        "slot": "G",
+        "limit": 10
+    }
+]
